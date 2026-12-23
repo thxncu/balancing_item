@@ -1,0 +1,214 @@
+commodity,area,longest_run,status
+gas,AE,0,run shorter than 120 months
+gas,AL,0,run shorter than 120 months
+gas,AM,0,run shorter than 120 months
+gas,AO,0,run shorter than 120 months
+gas,AR,43,run shorter than 120 months
+gas,AT,202,selected
+gas,AU,0,run shorter than 120 months
+gas,AZ,168,remainder zero
+gas,BB,0,run shorter than 120 months
+gas,BD,39,run shorter than 120 months
+gas,BE,202,selected
+gas,BG,154,remainder zero
+gas,BH,112,run shorter than 120 months
+gas,BN,178,selected
+gas,BO,0,run shorter than 120 months
+gas,BR,0,run shorter than 120 months
+gas,BY,0,run shorter than 120 months
+gas,BZ,0,run shorter than 120 months
+gas,CA,130,remainder zero
+gas,CH,202,stock constant or zero
+gas,CL,165,remainder zero
+gas,CN,0,run shorter than 120 months
+gas,CO,2,run shorter than 120 months
+gas,CZ,202,remainder zero
+gas,DE,166,remainder zero
+gas,DK,202,selected
+gas,DO,44,run shorter than 120 months
+gas,DZ,0,run shorter than 120 months
+gas,EC,0,run shorter than 120 months
+gas,EE,202,stock constant or zero
+gas,EG,0,run shorter than 120 months
+gas,ES,202,selected
+gas,FI,202,remainder zero
+gas,FR,202,selected
+gas,GA,0,run shorter than 120 months
+gas,GB,202,selected
+gas,GE,63,run shorter than 120 months
+gas,GQ,0,run shorter than 120 months
+gas,GR,202,remainder zero
+gas,GT,0,run shorter than 120 months
+gas,HK,93,run shorter than 120 months
+gas,HR,154,remainder zero
+gas,HU,202,remainder zero
+gas,ID,166,stock constant or zero
+gas,IE,202,remainder zero
+gas,IN,1,run shorter than 120 months
+gas,IQ,0,run shorter than 120 months
+gas,IR,0,run shorter than 120 months
+gas,IT,202,remainder zero
+gas,JP,202,selected
+gas,KR,202,selected
+gas,KW,0,run shorter than 120 months
+gas,KZ,0,run shorter than 120 months
+gas,LT,202,remainder zero
+gas,LU,202,stock constant or zero
+gas,LV,202,remainder zero
+gas,LY,0,run shorter than 120 months
+gas,MA,35,run shorter than 120 months
+gas,MD,76,run shorter than 120 months
+gas,MK,21,run shorter than 120 months
+gas,MM,3,run shorter than 120 months
+gas,MT,154,remainder zero
+gas,MX,0,run shorter than 120 months
+gas,MY,0,run shorter than 120 months
+gas,NG,0,run shorter than 120 months
+gas,NL,154,remainder zero
+gas,NO,166,selected
+gas,NZ,202,remainder zero
+gas,OM,0,run shorter than 120 months
+gas,PA,0,run shorter than 120 months
+gas,PE,44,run shorter than 120 months
+gas,PG,27,run shorter than 120 months
+gas,PH,214,remainder zero
+gas,PL,202,remainder zero
+gas,PT,202,selected
+gas,QA,0,run shorter than 120 months
+gas,RO,154,remainder zero
+gas,RS,34,run shorter than 120 months
+gas,RU,0,run shorter than 120 months
+gas,SE,202,remainder zero
+gas,SG,0,run shorter than 120 months
+gas,SI,202,stock constant or zero
+gas,SK,202,remainder zero
+gas,SR,0,run shorter than 120 months
+gas,TH,0,run shorter than 120 months
+gas,TN,112,run shorter than 120 months
+gas,TR,202,remainder zero
+gas,TT,0,run shorter than 120 months
+gas,TW,160,selected
+gas,UA,129,selected
+gas,US,0,"excluded, analysed before"
+gas,UY,0,run shorter than 120 months
+gas,VE,0,run shorter than 120 months
+gas,VN,5,run shorter than 120 months
+gas,ZA,86,run shorter than 120 months
+oil,AE,120,selected
+oil,AL,26,run shorter than 120 months
+oil,AM,0,run shorter than 120 months
+oil,AO,157,selected
+oil,AR,185,selected
+oil,AT,298,remainder zero
+oil,AU,298,selected
+oil,AZ,24,run shorter than 120 months
+oil,BB,175,remainder zero
+oil,BD,0,run shorter than 120 months
+oil,BE,298,remainder zero
+oil,BG,285,remainder zero
+oil,BH,148,remainder zero
+oil,BM,0,run shorter than 120 months
+oil,BN,298,remainder zero
+oil,BO,175,selected
+oil,BR,185,remainder zero
+oil,BY,0,run shorter than 120 months
+oil,BZ,175,remainder zero
+oil,CA,298,selected
+oil,CH,298,remainder zero
+oil,CL,298,selected
+oil,CN,0,run shorter than 120 months
+oil,CO,177,remainder zero
+oil,CR,175,remainder zero
+oil,CU,175,stock constant or zero
+oil,CY,286,remainder zero
+oil,CZ,298,remainder zero
+oil,DE,298,selected
+oil,DK,298,selected
+oil,DO,177,remainder zero
+oil,DZ,128,selected
+oil,EC,216,selected
+oil,EE,298,stock constant or zero
+oil,EG,0,run shorter than 120 months
+oil,ES,298,remainder zero
+oil,FI,297,selected
+oil,FR,298,selected
+oil,GA,84,run shorter than 120 months
+oil,GB,298,selected
+oil,GD,175,stock constant or zero
+oil,GE,7,run shorter than 120 months
+oil,GM,0,run shorter than 120 months
+oil,GQ,84,run shorter than 120 months
+oil,GR,297,remainder zero
+oil,GT,175,stock constant or zero
+oil,GY,175,stock constant or zero
+oil,HK,298,stock constant or zero
+oil,HN,175,stock constant or zero
+oil,HR,261,remainder zero
+oil,HT,175,stock constant or zero
+oil,HU,298,remainder zero
+oil,ID,66,run shorter than 120 months
+oil,IE,298,remainder zero
+oil,IN,97,run shorter than 120 months
+oil,IQ,133,selected
+oil,IR,61,run shorter than 120 months
+oil,IS,298,stock constant or zero
+oil,IT,298,selected
+oil,JM,175,remainder zero
+oil,JP,298,selected
+oil,KR,298,selected
+oil,KW,125,stock constant or zero
+oil,KZ,0,run shorter than 120 months
+oil,LT,286,remainder zero
+oil,LU,298,stock constant or zero
+oil,LV,298,stock constant or zero
+oil,LY,27,run shorter than 120 months
+oil,MA,12,run shorter than 120 months
+oil,MD,0,run shorter than 120 months
+oil,MK,92,run shorter than 120 months
+oil,MM,72,run shorter than 120 months
+oil,MT,164,stock constant or zero
+oil,MU,0,run shorter than 120 months
+oil,MX,297,selected
+oil,MY,0,run shorter than 120 months
+oil,NE,0,run shorter than 120 months
+oil,NG,214,selected
+oil,NI,175,remainder zero
+oil,NL,298,remainder zero
+oil,NO,298,selected
+oil,NP,2,run shorter than 120 months
+oil,NZ,298,selected
+oil,OM,72,run shorter than 120 months
+oil,PA,175,remainder zero
+oil,PE,271,selected
+oil,PG,21,run shorter than 120 months
+oil,PH,260,derived (country note)
+oil,PL,298,remainder zero
+oil,PT,298,remainder zero
+oil,PY,175,remainder zero
+oil,QA,124,selected
+oil,RO,285,selected
+oil,RS,33,run shorter than 120 months
+oil,RU,79,run shorter than 120 months
+oil,SA,281,selected
+oil,SD,0,run shorter than 120 months
+oil,SE,298,selected
+oil,SG,0,run shorter than 120 months
+oil,SI,298,stock constant or zero
+oil,SK,298,remainder zero
+oil,SR,175,stock constant or zero
+oil,SV,175,remainder zero
+oil,SY,0,run shorter than 120 months
+oil,SZ,0,run shorter than 120 months
+oil,TH,297,selected
+oil,TJ,0,run shorter than 120 months
+oil,TN,210,selected
+oil,TR,298,selected
+oil,TT,175,remainder zero
+oil,TW,298,remainder zero
+oil,UA,35,run shorter than 120 months
+oil,US,0,"excluded, analysed before"
+oil,UY,175,selected
+oil,VE,39,run shorter than 120 months
+oil,VN,16,run shorter than 120 months
+oil,YE,0,run shorter than 120 months
+oil,ZA,90,run shorter than 120 months

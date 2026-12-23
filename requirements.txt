@@ -1,0 +1,8 @@
+# versions used for the paper; other recent versions should work
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+cvxpy==1.10.0
+clarabel==0.11.1
+openpyxl      # only for run_all.py raw
